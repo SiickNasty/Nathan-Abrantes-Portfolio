@@ -1,24 +1,11 @@
-function displayMessage(){
-    alert('Hello')
-}
+console.log("JavaScript is working!");
 
-// const button = document.querySelector('button')
-// const btn = document.querySelector('#btn-1');
-// btn.addEventListener('click', addParagraph);
-
-document.querySelector('button').onclick=addParagraph;
-
-function addParagraph(){
-    const newElement = document.createElement('p');
-    newElement.textContent='New Paragraph';
-    // document.body.appendChild(newElement);
-    document.querySelector('.container').appendChild(newElement);
-}
-
-function removeParagraph(){
-    const list = document.querySelector('.container');
-    if (list.children.length != 0)
+function showPage(pageId)
+{
+    const pages = document.querySelectorAll(".page");
+    for (let i = 0; i < pages.length; i++)
     {
-        list.removeChild(list.lastChild);
+        pages[i].classList.remove("active");
     }
+    document.getElementById(pageId).classList.add("active");
 }
