@@ -1,12 +1,259 @@
-/*style.css*/
-button{
-    background-color: navy;
-    color:white;
-    height: 30px;
-    border-radius: 5px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-button:hover{
-    cursor: pointer;
-    opacity: 0.8;
+/* navigation buttons */
+nav 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    padding: 20px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+nav a 
+{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+
+    padding: 10px 20px;
+    border-radius: 8px;
+
+    transition: .3s;
+}
+nav a:hover 
+{
+    background-color: #000000;
+    color: white;
+}
+
+/* nav - mobile */
+@media (max-width: 768px)
+{
+    nav
+    {
+        gap: 5px;
+        padding: 10px;
+    }
+
+    nav a
+    {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+}
+
+/* home screen */
+#home 
+{
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* about me */
+#about 
+{
+    min-height: 100vh;
+    background-color: #131f47;
+    color: white;
+
+    padding: 80px 10%;
+    text-align: center;
+}
+.about-container 
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+
+    margin-top: 50px;
+}
+.about-image img 
+{
+    width: 300px;
+    border-radius: 15px;
+}
+.about-text 
+{
+    max-width: 300px;
+    text-align: left;
+}
+
+/* about - mobile */
+@media (max-width: 768px) 
+{
+    .about-container 
+    {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-image img 
+    {
+        width: 220px;
+    }
+
+    .about-text 
+    {
+        text-align: center;
+    }
+}
+
+/* hide inactive screen */
+section.page:not(.active)
+{
+    display: none !important;
+}
+
+/* projects */
+#projects
+{
+    min-height: 100vh;
+    background-color: #0a216d;
+    color: white;
+    padding: 100px 2%;
+    text-align: center;
+}
+.projects-container
+{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.project-card
+{
+    background-color: #4771f162;
+    flex: 1;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.project-card img,
+.project-card video
+{
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #000000;
+}
+.project-card h2
+{
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.project-card p
+{
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.project-card a
+{
+    color: rgb(1, 5, 8);
+    text-decoration: none;
+    font-size: 18px;
+
+    padding: 10px 20px;
+    border-radius: 8px;
+
+    transition: .3s;
+    margin-top: auto;
+}
+.project-card:hover 
+{
+    background-color: #3734e1;
+    color: white;
+}
+
+/* project mobile */
+@media (max-width: 768px)
+{
+    .projects-container
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* contact */
+#contact
+{
+    min-height: 100vh;
+    background-color: #15224e;
+    color: white;
+    padding: 100px 5%;
+    text-align: center;
+}
+.contact-container
+{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.contact-card
+{
+    background-color: #233D94;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-card a
+{
+    color: rgb(189, 38, 206);
+    text-decoration: none;
+    font-size: 18px;
+}
+.contact-card img
+{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    align-self: center;
+}
+
+/* contact - mobile */
+@media (max-width: 768px)
+{
+    .contact-container
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-card
+    {
+        max-width: 100%;
+    }
 }
