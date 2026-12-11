@@ -75,9 +75,14 @@ nav a:hover
 /* about me */
 #about 
 {
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../images/bg.jpg");
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 100vh;
-    background-color: #131f47;
-    color: white;
 
     padding: 80px 10%;
     text-align: center;
@@ -131,9 +136,20 @@ section.page:not(.active)
 /* projects */
 #projects
 {
+    height: 100vh;
+
+    padding: 80px 10%;
+    text-align: center;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 100vh;
-    background-color: #0a216d;
-    color: white;
+
     padding: 100px 2%;
     text-align: center;
 }
@@ -205,9 +221,18 @@ section.page:not(.active)
 /* contact */
 #contact
 {
+    padding: 80px 10%;
+    text-align: center;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 100vh;
-    background-color: #15224e;
-    color: white;
+
     padding: 100px 5%;
     text-align: center;
 }
