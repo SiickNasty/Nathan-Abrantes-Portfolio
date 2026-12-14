@@ -136,8 +136,6 @@ section.page:not(.active)
 /* projects */
 #projects
 {
-    height: 100vh;
-
     padding: 80px 10%;
     text-align: center;
 
